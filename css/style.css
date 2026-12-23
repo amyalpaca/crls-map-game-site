@@ -84,3 +84,43 @@ nav {
     flex-direction: column;
     margin: 10px;
 }
+
+#interactive-map {
+    width: 80%;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.map-container {
+    position: relative;
+    width: 100%;
+}
+
+.map-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.map-region {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 0.25em 0.55em;
+    border: 1px solid #333;
+    background: rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+    font-size: clamp(9px, 0.95vw, 14px);
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+#map-info {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #111;
+}
+
+#map-info p {
+    margin: 0;
+}
