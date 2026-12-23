@@ -1,6 +1,9 @@
-html {
+html, body {
     box-sizing: border-box;
-
+    background-color: #45423b;
+    background-image: linear-gradient(180deg, #040301 0%, #242019 20%, #3a3732 40%, #4c4a44 60%, #66625a 80%, #8f8779 100%);
+    background-repeat: no-repeat;
+    min-height: 100dvh;
 }
 
 ul {
@@ -18,3 +21,4 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
