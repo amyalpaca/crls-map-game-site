@@ -53,3 +53,29 @@ main {
     flex-direction: column;
     align-items: center;
 }
+
+.player-page {
+    display: flex;
+    gap: 20px;
+    margin: 10px;
+}
+
+.flag {
+    display: flex;
+    flex: 2;
+    margin: 2px 0;
+}
+
+.flag img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.country-info {
+    display: flex;
+    flex: 3;
+    flex-direction: column;
+    margin: 2px;
+}
